@@ -28,8 +28,8 @@
     </ul>
     <p>
       Nome completo: <!-- PREENCHA O NOME ABAIXO, SUBSTITUINDO OS TRAÇOS -->
-      <strong>__________________________</strong><br>
-      Matrícula: <strong>__________________________</strong>
+      <strong>Marcus Vinicius Silva Francisquini</strong><br>
+      Matrícula: <strong>2024210220057</strong>
     </p>
   </div>
 
@@ -43,7 +43,32 @@
 
   <!-- INÍCIO DA RESPOSTA 1 -->
   <div class="resposta">
-    <p>Escreva sua resposta aqui, substituindo este texto.</p>
+    <p>Pull Request é uma forma de controlar o que é aprovado ou reprovado para alteração no repositório. Somente com a permissão de alguém que é possível subir alterações de fato. Ele é usado nesse cenário para garantir que alterações erradas ou indesejadas sejam alocadas dentro da brach "main" antes de qualquer verificação humana, protegendo assim a branch.</p>
+    <h4>Sequência de comandos no Git:</h4>
+    <pre><code>
+      # 1. Atualizar a branch main local
+      git checkout main
+      git pull origin main
+
+      # 2. Criar e acessar uma nova branch para a tarefa
+      git checkout -b feature/minha-alteracao
+
+      # 3. Adicionar e salvar as alterações (commit)
+      git add .
+      git commit -m "feat: adiciona nova funcionalidade"
+
+      # 4. Enviar a branch para o repositório remoto
+      git push -u origin feature/minha-alteracao
+      </code></pre>
+
+      <h4>Sequência de passos no GitHub:</h4>
+      <ol>
+        <li>Acessar o repositório no GitHub e clicar em <strong>Compare &amp; pull request</strong></li>
+        <li>Conferir se a branch de destino (<em>base</em>) é a <code>main</code> e a de origem (<em>compare</em>) é a <code>feature/minha-alteracao</code>.</li>
+        <li>Preencher o título e a descrição explicando as mudanças e clicar em <strong>Create pull request</strong>.</li>
+        <li>Aguardar a revisão da equipe e a aprovação nos testes automáticos.</li>
+        <li>Clicar em <strong>Merge pull request</strong> e depois em <strong>Confirm merge</strong> para mesclar na <code>main</code>.</li>
+      </ol>
   </div>
   <!-- FIM DA RESPOSTA 1 -->
 
@@ -63,7 +88,46 @@
 
   <!-- INÍCIO DA RESPOSTA 2 -->
   <div class="resposta">
-    <p>Escreva seu código HTML aqui, substituindo este texto.</p>
+    <h1>Marcus Vinicius Silva Francisquini</h1>
+    <p>
+      Sou estudante de SI na UNIESP, apaixonado por desenvolvimento de software e em busca de aprimorar minhas habilidades em programação.
+    </p>
+
+    <h2>Hobbies e Interesses</h2>
+    <ul>
+      <li>Programação e desenvolvimento web</li>
+      <li>Jogos eletrônicos</li>
+      <li>Ouvir música e assistir séries</li>
+    </ul>
+
+    <h2>Disciplinas Cursadas</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Disciplina</th>
+          <th>Semestre</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tópicos Especiais em Programação (TEP)</td>
+          <td>2026.2</td>
+        </tr>
+        <tr>
+          <td>Algoritmos e Lógica de Programação</td>
+          <td>2025.1</td>
+        </tr>
+        <tr>
+          <td>Banco de Dados</td>
+          <td>2025.2</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      Confira meus projetos no 
+      <a href="https://github.com/MarcusUniesp" target="_blank" rel="noopener noreferrer">meu perfil do GitHub</a>.
+    </p>
   </div>
   <!-- FIM DA RESPOSTA 2 -->
 

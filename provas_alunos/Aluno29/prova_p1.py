@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "Marcus Vinicius Silva Francisquini"       # preencha com seu nome completo
+MATRICULA = "2024210220057"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,7 +21,24 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+O laço `for` percorre uma sequência ou coleção com um número definido de elementos, enquanto o `while` repete um bloco de código enquanto uma condição lógica permanecer verdadeira, sem saber previamente quantas repetições ocorrerão.
+
+Quando usar cada um:
+- `for`: mais indicado quando já sabemos o limite de repetições ou precisamos iterar sobre itens de uma lista, string ou intervalo numérico.
+- `while`: mais indicado quando a repetição depende de uma condição dinâmica que muda durante a execução.
+
+Exemplos de código:
+
+# Exemplo com for:
+frutas = ["maçã", "banana", "uva"]
+for fruta in frutas:
+    print(fruta)
+
+# Exemplo com while:
+contador = 0
+while contador < 3:
+    print(contador)
+    contador += 1
 """
 
 
@@ -50,7 +67,18 @@ Escreva sua resposta aqui, substituindo este texto.
 
 def contar_palavras(texto):
     # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+    texto = texto.lower()
+    
+    for sinal in ".,;!?":
+        texto = texto.replace(sinal, "")
+        
+    palavras = texto.split()
+    contagem = {}
+    
+    for palavra in palavras:
+        contagem[palavra] = contagem.get(palavra, 0) + 1
+        
+    return contagem
 
 
 # ---------------------------------------------------------------------------
